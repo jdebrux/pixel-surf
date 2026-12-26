@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Pixel Surf</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><path fill='%231f6480' d='M0 0h8v8H0z'/><path fill='%23f6fae8' d='M1 3h3V2h2v1h1v1H5v1H4V4H1z'/></svg>" />
+  </head>
+  <body>
+    <canvas id="game" aria-label="A surfer riding a breaking wave"></canvas>
+    <div id="hud">
+      <div id="speed"></div>
+      <p id="turn">Turn your phone sideways for a bigger wave.</p>
+      <p id="message" role="status">Steer with the arrow keys or WASD. Hold Space to crouch, let go in a turn for speed.</p>
+    </div>
+    <details id="panel">
+      <summary>Tune</summary>
+      <div id="sliders"></div>
+    </details>
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>
